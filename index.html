@@ -208,7 +208,8 @@
   .seg button[aria-pressed="true"][data-like="dislike"] { color: #fff; border-color: var(--sapphire1); background: linear-gradient(180deg, var(--sapphire2), var(--sapphire3)); }
 
   /* みんなの集計 */
-  .open-stats { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 52px; margin: 0 0 16px; cursor: pointer;
+  .help-link { display: flex; align-items: center; justify-content: center; min-height: 48px; margin: 20px auto 0; color: inherit; font-weight: 700; font-size: 16px; text-decoration: underline; text-underline-offset: 4px; }
+.open-stats { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 52px; margin: 0 0 16px; cursor: pointer;
     font: 900 17px 'M PLUS Rounded 1c', sans-serif; color: #fff; border-radius: 999px; border: 2px solid var(--sapphire1);
     background: linear-gradient(180deg, var(--sapphire2), var(--sapphire3)); box-shadow: 0 4px 0 #06173d, 0 0 16px rgba(47, 124, 246, .45); }
   .stats { position: fixed; inset: 0; z-index: 12; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;
@@ -378,6 +379,7 @@
     <button type="submit" class="go" id="submit"></button>
     <p class="msg" id="msg" role="alert"></p>
   </form>
+  <a class="help-link" href="https://haruuta-iriguchi-d4c69g5w.web.app/tsukaikata?n=lunch" target="_blank" rel="noopener">このページの使い方</a>
 </div>
 
 <div class="win" id="win" hidden>
